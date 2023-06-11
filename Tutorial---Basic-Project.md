@@ -4,4 +4,16 @@ This is a basic tutorial meant for creating a basic frc robot project using this
 
 File Structure
 
-`src/main/java`
+`src/main/java/frc/robot`
+
+---- `Main.java`
+
+---- `Robot.java`
+
+---- `robots`
+
+---- ---- `ExampleContainer.java`
+
+---- `commands`
+
+---- ---- `ExampleAuto.java`
