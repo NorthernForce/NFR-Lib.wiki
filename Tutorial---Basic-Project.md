@@ -1,1 +1,7 @@
-# This is a basic tutorial meant for creating a basic frc robot project using this repository.
+This is a basic tutorial meant for creating a basic frc robot project using this repository.
+
+#### Structure
+
+File Structure
+
+`src/main/java`
